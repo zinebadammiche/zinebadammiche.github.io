@@ -1,5 +1,3 @@
-          })}
-        </section>
 
         <section id="research" className="section">
           <SectionHeading eyebrow="Academic work" title="Research & publications" />
@@ -50,6 +48,8 @@
                 <div className="meta">{certificate.issuer}</div>
                 <div>
                   <h3>{certificate.title}</h3>
+                  {certificate.instructors && <p>{certificate.instructors}</p>}
+                  {certificate.duration && <p>{certificate.duration}</p>}
                   {certificate.url && <External href={certificate.url}>Verify credential</External>}
                 </div>
                 <span className="time">{certificate.date}</span>
