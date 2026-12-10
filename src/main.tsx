@@ -194,9 +194,9 @@ function App() {
 
       <header className="header">
         <div className="shell nav">
-          <a className="brand" href="#home" onClick={() => setMenu(false)}>
-            Zineb Adammiche<span>.</span>
-          </a>
+         <a className="brand" href="#home">
+         <span className="brand-mark">ZA.</span>
+               </a>
           <button
             type="button"
             className="menu-button"
