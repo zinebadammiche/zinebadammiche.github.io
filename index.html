@@ -73,7 +73,7 @@ const filters=[...document.querySelectorAll('.filter')],projects=[...document.qu
 const back=document.getElementById('back');window.addEventListener('scroll',()=>{back.hidden=window.scrollY<500},{passive:true});back.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));document.getElementById('year').textContent=new Date().getFullYear();
 // Optional files: upload assets/profile.jpg and assets/cv.pdf to your repository.
 // Until then, the initials are displayed and the CV download button stays hidden.
-const photo=new Image();photo.alt='Zineb Adammiche';photo.onload=()=>{document.getElementById('portrait').replaceChildren(photo)};photo.src='assets/profile.jpg';
+const photo=new Image();photo.alt='Zineb Adammiche';photo.onload=()=>{document.getElementById('portrait').replaceChildren(photo)};photo.src='assets/profile.png';
 if(location.protocol==='https:'||location.protocol==='http:'){fetch('assets/cv.pdf',{method:'HEAD'}).then(r=>{if(r.ok&&/pdf|octet-stream/i.test(r.headers.get('content-type')||''))document.getElementById('cv-link').hidden=false}).catch(()=>{})}
 </script>
 </body>
