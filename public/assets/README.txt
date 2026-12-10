@@ -1,0 +1,1 @@
+Ajouter profile.jpg (photo originale complète) et cv.pdf ici. Les fichiers existants du dossier assets/ à la racine seront conservés par le workflow GitHub Actions, tant qu'ils ne sont pas remplacés ici.
