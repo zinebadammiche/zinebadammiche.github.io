@@ -255,3 +255,26 @@ summary:hover { text-decoration: underline; }
   border-color: #004AAD;
   color: #FFFFFF;
 }
+:root:not([data-theme="dark"]) {
+  color-scheme: only light;
+  --bg: #EBF0FA;
+  --ink: #1E293B;
+  --muted: #545454;
+  --accent: #004AAD;
+  --accent-2: #003478;
+  --line: #D3DDED;
+  --panel: #E1E9F7;
+  --paper: #FFFFFF;
+  --header: #EBF0FA;
+  --button-bg: #004AAD;
+  --button-ink: #FFFFFF;
+  --focus: #004AAD;
+}
+
+:root:not([data-theme="dark"]) body {
+  background-color: #EBF0FA;
+}
+
+:root:not([data-theme="dark"]) .project h3 {
+  color: #004AAD;
+}
