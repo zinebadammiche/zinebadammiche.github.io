@@ -50,6 +50,24 @@
   --shadow: 0 4px 16px rgba(0, 0, 0, .12);
   --shadow-hover: 0 12px 28px rgba(0, 0, 0, .24);
 }
+.brand {
+  color: var(--ink);
+  font-weight: 750;
+  font-size: 1rem;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--accent);
+  letter-spacing: -0.04em;
+}
 *, *::before, *::after { box-sizing: border-box; }
 html { background-color: var(--bg); scroll-behavior: smooth; scroll-padding-top: 100px; }
 body { margin: 0; background-color: var(--bg); color: var(--ink); font-size: 16px; line-height: 1.7; }
