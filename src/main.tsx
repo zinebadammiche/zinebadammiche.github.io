@@ -78,7 +78,11 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
           <div className="details">
             <h4>Approach</h4>
             <p>{project.approach}</p>
-            <h4>Outcome</h4>
+            <h4>Technical contributions</h4>
+            <ul style={{ paddingInlineStart: '1.15rem', margin: '8px 0 14px', color: 'var(--muted)', fontSize: '.9rem' }}>
+              {project.contributions?.map((item) => <li key={item} style={{ marginBottom: '7px' }}>{item}</li>)}
+            </ul>
+            <h4>Results &amp; deliverables</h4>
             <p>{project.result}</p>
             {project.link && (
               <External href={project.link}>{project.linkLabel ?? 'Project link'}</External>
@@ -177,7 +181,7 @@ function App() {
     const matchesCategory = filter === 'All' || project.categories.includes(filter);
     const searchableText = [
       project.title, project.context, project.summary, project.approach,
-      project.result, ...project.tools, ...project.categories,
+      project.result, ...project.contributions, ...project.tools, ...project.categories,
     ].join(' ').toLowerCase();
     return matchesCategory && searchableText.includes(normalizedQuery);
   });
@@ -194,9 +198,9 @@ function App() {
 
       <header className="header">
         <div className="shell nav">
-         <a className="brand" href="#home">
-         <span className="brand-mark">ZA.</span>
-               </a>
+          <a className="brand" href="#home" onClick={() => setMenu(false)}>
+            Zineb Adammiche<span>.</span>
+          </a>
           <button
             type="button"
             className="menu-button"
@@ -280,6 +284,10 @@ function App() {
                   <h3>{job.role}</h3>
                   <p className="institution">{job.org}</p>
                   <p>{job.text}</p>
+                  <ul style={{ paddingInlineStart: '1.15rem', margin: '12px 0', color: 'var(--muted)', fontSize: '.93rem' }}>
+                    {job.responsibilities?.map((item) => <li key={item} style={{ marginBottom: '6px' }}>{item}</li>)}
+                  </ul>
+                  <p className="tools">{job.tools?.join(' · ')}</p>
                   {projectId && <button type="button" className="text-button" onClick={() => showProject(projectId)}>Related project ↗</button>}
                 </div>
               </article>
